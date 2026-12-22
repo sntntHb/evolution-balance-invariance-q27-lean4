@@ -1,0 +1,27 @@
+{
+  "title": "Formal Negative Resolution of Question 27 Balance-Invariance Subquestion (arXiv:2610.22248): Basis Dependence of Graph Balance for Degenerate Evolution Algebras",
+  "description": "<p>This work resolves the balance-invariance subquestion of Question 27 (<em>Basis-independent graph invariants</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026). While graph balance of Γ(<em>A</em>, <em>B</em>) is invariant for non-degenerate evolution algebras, Question 27 asks whether balance remains independent of the natural basis <em>B</em> for arbitrary (possibly degenerate) evolution algebras. (The remaining open-ended subquestions for non-degenerate algebras remain open.)</p><p>We prove the answer is negative over every field <em>K</em> of arbitrary characteristic (including char <em>K</em> = 2), with exact minimal dimension dim <em>A</em> = 3. We construct: (1) a 3-dimensional weakly connected degenerate algebra <em>A</em>₁ (<em>e</em>₀² = <em>e</em>₁ + <em>e</em>₂, <em>e</em>₁² = <em>e</em>₀, <em>e</em>₂² = 0) with balance 2 in {<em>e</em>₀, <em>e</em>₁, <em>e</em>₂} and balance 1 in {<em>e</em>₀ + <em>e</em>₂, <em>e</em>₁, <em>e</em>₂}; (2) a 3-dimensional indecomposable nilpotent counterexample (<em>e</em>₀² = <em>e</em>₁, <em>e</em>₁² = <em>e</em>₂, <em>e</em>₂² = 0) shifting from balance 0 to 1; and (3) for every <em>k</em> ≥ 2, a (<em>k</em> + 2)-dimensional indecomposable degenerate family shifting from balance <em>k</em> to 1. Conversely, we prove that for every 1- and 2-dimensional degenerate evolution algebra over any field <em>K</em>, graph balance is strictly basis-independent.</p><p>All five main theorems are machine-checked in <code>EvolutionBalanceQ27.lean</code> (1,723 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), paired with a stdlib-only Python harness (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-balance-invariance-q27-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "graph balance",
+    "degenerate evolution algebras",
+    "directed graphs",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

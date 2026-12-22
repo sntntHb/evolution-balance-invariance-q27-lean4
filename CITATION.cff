@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Formal Negative Resolution of Question 27 Balance-Invariance Subquestion (arXiv:2610.22248): Basis Dependence of Graph Balance for Degenerate Evolution Algebras"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/evolution-balance-invariance-q27-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542669"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542669"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542668"
+    description: "Zenodo concept DOI (all versions)"

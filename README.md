@@ -1,6 +1,6 @@
 # Balance Non-Invariance for Degenerate Evolution Algebras (`arXiv:2610.22248`, Question 27, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542669.svg)](https://doi.org/10.5281/zenodo.25542669)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](EvolutionBalanceQ27.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Unsolved Science PR #4997](https://img.shields.io/badge/Unsolved%20Science-PR%20%234997-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4997)
@@ -73,3 +73,9 @@ All theorems below are formally proved in standalone pure Lean 4 (`v4.36.0`, `In
 lean EvolutionBalanceQ27.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542669](https://doi.org/10.5281/zenodo.25542669)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542668](https://doi.org/10.5281/zenodo.25542668)
+- **Zenodo Record:** https://zenodo.org/record/25542669
